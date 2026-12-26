@@ -1,12 +1,275 @@
-﻿<html>
-   <head>
-		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-		<meta http-equiv="refresh" content="0;url=./search">
-		<title>页面加载中...</title>
-		<link rel="shortcut icon" href="warning-16.ico" type="image/x-icon" />
-   </head>
+<!DOCTYPE html>
+<html data-page-node-id="gdiqe4gu34KxowGRJNUvUt" lang="zh-CN"><head data-page-node-id="L50T4C3MxI668DeOcZCZcA">
+<meta data-page-node-id="ZdkmIFTexWDocZRoSh8Lql" charset="utf-8">
+<meta data-page-node-id="adFslUgGKfHSMZG1WLGIOL" name="viewport" content="width=device-width, initial-scale=1">
+<title data-page-node-id="2kZ68ZdqaE0qHR2yuNaj7o" data-pnid-children="PvFUJJi7D7v9FyjMw7Sttd">MRK 的个人小站 · ksite.cn</title>
+<meta data-page-node-id="tqNjKNWuq9X58rstVtF7Jg" name="description" content="kongfl888 (MRK) 的个人主页，后续内容与动态请前往 B 站主页查看。">
+<style data-page-node-id="D5HY6Ai8Jpz0FhrOxYpHdq" data-pnid-children="qPDCnX6gI82vdHYpDc7roQ">
+  :root {
+    --bg: #f5efe6;
+    --card: #fffdf8;
+    --text: #4b4037;
+    --heading: #6b4d3e;
+    --muted: #8b7d6f;
+    --line: #e7dccb;
+    --accent: #b36a4f;
+    --accent-hover: #98553d;
+    --tint: #fbf2e7;
+    --tint-line: #ecd8c2;
+    --soft: #f8f1e6;
+    --serif: Georgia, "Songti SC", "STSong", "Noto Serif CJK SC", "SimSun", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    padding: 52px 20px 72px;
+    background: linear-gradient(180deg, #f8f1e6 0%, var(--bg) 260px, #f4ede3 100%);
+    color: var(--text);
+    font: 15px/2 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+          "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  }
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    box-shadow: 0 8px 28px rgba(107, 77, 62, .06);
+    padding: 48px 52px 40px;
+  }
+  header {
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+  }
+  .brand {
+    font-family: var(--serif);
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: .05em;
+    margin: 0 0 8px;
+    color: var(--heading);
+  }
+  .tagline {
+    margin: 0;
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: .06em;
+  }
+  .lead {
+    margin: 24px 0 0;
+    font-family: var(--serif);
+    font-size: 15px;
+    color: #6b5b4e;
+    letter-spacing: .03em;
+  }
+  .cta {
+    margin: 28px 0 0;
+    padding: 24px 28px;
+    background: var(--tint);
+    border: 1px solid var(--tint-line);
+    border-radius: 4px;
+  }
+  .cta-title {
+    margin: 0 0 6px;
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 600;
+    letter-spacing: .03em;
+    color: var(--heading);
+  }
+  .cta-desc {
+    margin: 0 0 18px;
+    font-size: 13px;
+    color: #7c6b5d;
+  }
+  .btn {
+    display: inline-block;
+    padding: 10px 22px;
+    background: var(--accent);
+    color: #fff;
+    border-radius: 4px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: .03em;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(179, 106, 79, .18);
+    transition: background .15s, box-shadow .15s;
+  }
+  .btn:hover {
+    background: var(--accent-hover);
+    box-shadow: 0 3px 12px rgba(179, 106, 79, .24);
+    text-decoration: none;
+  }
+  .url {
+    margin: 12px 0 0;
+    font-size: 12px;
+    color: var(--muted);
+    word-break: break-all;
+  }
+  .url a { color: #9b6a52; }
+  .url a:hover { color: var(--accent); text-decoration: underline; }
+  section { padding-top: 32px; }
+  h2 {
+    font-family: var(--serif);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: .06em;
+    margin: 0 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
+    color: var(--heading);
+  }
+  h2::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    margin-right: 9px;
+    vertical-align: 2px;
+    background: var(--accent);
+    border-radius: 50%;
+    opacity: .8;
+  }
+  p { margin: 0 0 14px; }
+  p:last-child { margin-bottom: 0; }
+  ul {
+    margin: 0 0 14px;
+    padding-left: 20px;
+  }
+  li { margin-bottom: 6px; }
+  li:last-child { margin-bottom: 0; }
+  a.inline {
+    color: var(--accent);
+    text-decoration: underline;
+    text-decoration-color: #d9b8a6;
+    text-underline-offset: 3px;
+  }
+  a.inline:hover { color: var(--accent-hover); text-decoration-color: var(--accent-hover); }
+  .note {
+    margin-top: 22px;
+    padding: 14px 18px;
+    background: var(--soft);
+    border-left: 3px solid #d9b89f;
+    border-radius: 0 4px 4px 0;
+    font-size: 13px;
+    color: #7c6b5d;
+  }
+  .sign {
+    margin-top: 26px;
+    text-align: right;
+    font-family: var(--serif);
+    font-size: 14px;
+    letter-spacing: .06em;
+    color: var(--accent);
+  }
+  .cta-bottom {
+    margin-top: 34px;
+    padding: 22px 26px;
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    text-align: center;
+  }
+  .cta-bottom p {
+    margin: 0 0 14px;
+    font-family: var(--serif);
+    font-size: 14px;
+    letter-spacing: .04em;
+    color: #6b5b4e;
+  }
+  .cta-bottom .btn {
+    padding: 9px 20px;
+    font-size: 14px;
+  }
+  footer {
+    margin-top: 38px;
+    padding-top: 20px;
+    border-top: 1px solid var(--line);
+    font-size: 12px;
+    letter-spacing: .04em;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  @media (max-width: 600px) {
+    body { padding: 16px 12px 40px; }
+    .page { padding: 28px 22px 26px; }
+    .brand { font-size: 24px; }
+    .cta { padding: 20px; }
+    .cta-bottom { padding: 18px 16px; }
+  }
+</style>
+</head>
+<body data-page-node-id="k80R25c5Kkmn0eNo7WpQPM">
+<main data-page-node-id="2YvD0YhTBCsArkzSxhRHXH" class="page">
 
-   <body>
-      <h1></h1>
-   </body>
-</html>
+  <header data-page-node-id="wtZtQ9aFXZCHEshVq26byV">
+    <h1 data-page-node-id="FTBg7SBRZleyDMHXHhfzE3" class="brand">MRK 的个人小站</h1>
+    <p data-page-node-id="s1dvyspFzRLJMmOLvBdd7m" class="tagline">ksite.cn · kongfl888（MRK）</p>
+    <p data-page-node-id="uCEs0M2l0aOrUv69gOl6ff" class="lead">一个人、一点业余时间、一些自己折腾过的小记录。承蒙路过，欢迎坐坐。</p>
+  </header>
+
+  <div data-page-node-id="SriKiSSyUfULOf7i9cFcDk" class="cta">
+    <p data-page-node-id="RJ0Hpq3paHGyJBDbGVoFCG" class="cta-title">欢迎前往我的 B 站主页，关注我的动态
+</p>
+    <p data-page-node-id="Wk8JpfuQqCCsPlCYhgosET" class="cta-desc">一些内容可能会留在 B 站。麻烦移步主页，顺手点个关注，十分感谢。</p>
+    <a data-page-node-id="YCURzagHqFhyXcHcnAv1eS" class="btn" href="https://space.bilibili.com/4506525" target="_blank" rel="noopener">前往 B 站主页 · 关注 MRK</a>
+    <p data-page-node-id="rKpGE5pLo5AjHVrkxcVdpt" class="url">主页地址：<a data-page-node-id="IIVhQuEnFSRPzFCZpVHJf5" class="inline" href="https://space.bilibili.com/4506525" target="_blank" rel="noopener">https://space.bilibili.com/4506525</a></p>
+  </div>
+
+  <section data-page-node-id="0svjvAGuwOOVUP0GAMZJKx">
+    <h2 data-page-node-id="QRtgLR7rd5JxBsCnLdTy9s">欢迎光临</h2>
+    <p data-page-node-id="1m7fpLIgNywlW7NGpEw3KW">这是 kongfl888 (MRK) 的个人技术博客站点，欢迎你来访问！</p>
+    <p data-page-node-id="alA136RSHCHIXsYFDXvxXS">欢迎光临本站！</p>
+    <p data-page-node-id="qAjeLa0aVIPtPGDCmGB3DK">旧博客点（包括163/lofter）已经停更，同时正式启用 ksite.cn 域名。</p>
+    <p data-page-node-id="GJs5choRU8V5VVfLcCqcf4">非常感谢各位一直以来的关注和支持，新的网站新的开始，请大家多多关照并能继续一如既往地支持下去！谢谢大家！</p>
+    <p data-page-node-id="bPZk70MGfndfaKuklBSrvU">欢迎大家访问和关注我的B站（<a data-page-node-id="A1hhWFOoOkdSLZKCooILL9" class="inline" href="https://space.bilibili.com/4506525" target="_blank" rel="noopener">https://space.bilibili.com/4506525</a>）</p>
+  </section>
+
+  <section data-page-node-id="GYeerlXibLf5iMqCBiGHLb">
+    <h2 data-page-node-id="3hAptsQHJNZmW54vruKg6Q">关于我，也关于这些记录</h2>
+    <p data-page-node-id="yBXTrwYnTLA1jPMCEuGANw">我并不是专业从业者，只是个喜欢动手折腾的普通爱好者。这些年陆续写下的东西，多半是自己在实际使用中走了弯路、查了资料、反复试过之后留下的笔记，谈不上什么教程，更不敢说权威。</p>
+    <p data-page-node-id="srlS3NTYT2VlC4GKw3L6Eq">涉及的内容大致是常用软件与系统工具、Windows 使用与维护、影音播放、硬件与网络这类日常话题。写得浅显、琐碎，也难免有考虑不周或过时之处；如果恰好帮到了你，那便很好，若没能帮上，也请多多包涵。</p>
+    <p data-page-node-id="9KMH6OpMJ4yWKD7eGVyvif">若有写得不对、表述不妥的地方，欢迎在 B 站评论区或私信里指出来，可能会不及时回复，但我会认真看、尽力改。也希望大家对彼此多一份耐心，理性交流。</p>
+  </section>
+
+  <section data-page-node-id="EH59PpUlU5dqaPmEwabKQg">
+    <h2 data-page-node-id="uL0t2VlxNUxEWyIAJC5dCJ">为什么只留下这一页</h2>
+    <p data-page-node-id="MeOcm0ciQw6Iusu6Nj3WlF">旧博客停更之后，个人精力实在有限，站点内容长期维护下去有些困难。网站暂停，与其留着一堆旧页面让人误以为还在更新，不如把站点精简成这一页说明，把后续的内容与讨论暂时统一放到 B 站主页。</p>
+    <p data-page-node-id="YzEKoEeW3T6CF7Z3PK8IBU">因此给大家带来的不便，我先说一声抱歉。老朋友如果想找我，直接去 B 站主页就好；新朋友如果刚认识我，也欢迎从那里开始。</p>
+    <div data-page-node-id="RyroBnGm4WPMghrsaZZZTa" class="note">
+      到 B 站主页后，可以看看最近的动态与投稿，评论区留言或私信都可以；回复未必及时，但我会尽量逐条读。
+    </div>
+  </section>
+
+  <section data-page-node-id="5W2L49U2Xq2JOUM9RDFxJy">
+    <h2 data-page-node-id="RoAC5C6n0qJO74IGNoxibX">关于分享与本分</h2>
+    <p data-page-node-id="KCUC2FvRqURBzOEAJk4ZzJ">自开博以来，一直坚守免费和有爱分享，至今未曾有半点商业盈利。坚持至今......</p>
+    <p data-page-node-id="rmzssrM6s3RFIAcotC3VVu">没做广告投放，没做内容推广，也没有会员机制；偶尔收到的赞助只用于域名与服务器的基本维护，与任何具体资源无关。能靠自己一点点整理、再免费分享出去，我已经很知足了。</p>
+    <p data-page-node-id="hmN2LFCxgsZBbm4QfYbpiu">分享时我尽量注明来源、尊重原作者的劳动。如果哪一天发现某处内容给权利人带来了困扰，或你觉得有不妥之处，请通过 B 站私信告诉我，我会第一时间核实并处理，不敢马虎。</p>
+  </section>
+
+  <section data-page-node-id="IMfnByEIjU85CicnxXUolx">
+    <h2 data-page-node-id="MOpntKOnYgFKgxEsC3ljID">写在最后</h2>
+    <p data-page-node-id="B9hULfMbv3UK4o7B4N5Y7F">从 163、lofter 到 ksite.cn，一晃许多年。谢谢每一位曾经停下来看过、留言过、提点过的朋友，也谢谢愿意容忍我这些粗浅笔记的人。能力有限，心意是真的。</p>
+    <p data-page-node-id="Qm0ciWkLKhF1ZUetBzU6I4">新的阶段，还是那句老话：免费、有爱、慢慢来。期待在 B 站主页继续和大家见面。</p>
+    <p data-page-node-id="4tpC8Yz0Z2onEELCw5ukug" class="sign">—— kongfl888（MRK）</p>
+  </section>
+
+  <div data-page-node-id="wtzBMAVhp5NZtVSzSlkElg" class="cta-bottom">
+    <p data-page-node-id="ePqjBFNFuxWulntrbsKIyv">后续分享与更新都在 B 站，欢迎访问并关注</p>
+    <a data-page-node-id="DgS5BziwDlrQm7CWgTnCht" class="btn" href="https://space.bilibili.com/4506525" target="_blank" rel="noopener">前往 https://space.bilibili.com/4506525</a>
+  </div>
+
+  <footer data-page-node-id="ZNCsy6TD0nB1JjElFAp3NM">
+    <span data-page-node-id="JoQWk4igJbCyYnIHMkSbea">MRK 的个人小站 · ksite.cn</span>
+    <span data-page-node-id="eZ0b6Br5HRFr5RkPW9UzsB">免费分享 · 非商业 · 有爱</span>
+  </footer>
+
+</main>
+
+
+</body></html>
